@@ -1,2 +1,2 @@
-# PythonGreta
+# Python-games
 pygame dragon ball
